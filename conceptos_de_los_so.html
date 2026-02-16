@@ -1,0 +1,77 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="es" xml:lang="es" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>Conceptos de los SO </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta http-equiv="content-language" content="es" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+	</head>
+<body class="exe-web-site" id="exe-node-6"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<div id="emptyHeader"></div>
+<div id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">SO</a></li>
+   <li><a href="inicio.html" class="no-ch">Inicio</a></li>
+   <li class="current-page-parent"><a href="desarrollo.html" class="current-page-parent daddy">Desarrollo</a>
+   <ul>
+      <li><a href="qu_es_un_so.html" class="no-ch">¿Qué es un SO?</a></li>
+      <li id="active"><a href="conceptos_de_los_so.html" class="active no-ch">Conceptos de los SO</a></li>
+      <li><a href="tipos_de_so.html" class="no-ch">Tipos de SO</a></li>
+   </ul>
+   </li>
+   <li><a href="cierre.html" class="no-ch">Cierre</a></li>
+</ul>
+</div>
+<div id='topPagination'>
+<div class="pagination noprt">
+<a href="qu_es_un_so.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="tipos_de_so.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</div>
+</div>
+<div id="main-wrapper">
+<div id="main"><a name="main"></a>
+<div id="nodeDecoration"><h1 id="nodeTitle">Conceptos de los SO</h1></div>
+<div class="iDevice_wrapper textIdevice" id="id9">
+<div class="iDevice emphasis0" >
+<div id="ta9_121_2" class="block iDevice_content">
+<div class="exe-text"><p><strong>2. CONCEPTOS DE LOS SISTEMAS OPERATIVOS</strong></p>
+<p>La interfaz entre el sistema operativo y los programas del usuario se define como el conjunto de "instrucciones ampliadas" que proporciona el sistema operativo. Estas instrucciones ampliadas se conocen como  llamadas al sistema.</p>
+<p>Las  llamadas  al  sistema  crean,  eliminan  y  utilizan  varios  objetos  del software, controlados por el sistema operativo.</p>
+<p>Los más importantes son los procesos y archivos, que presentamos en esta sección. Para ser más específicos, la discusión se centrará un poco en UNIX y MSDOS, los que de manera superficial son algo similares, aunque la mayoría de los principios se aplican, por lo general, a cualquiera de los demás sistemas, variando sólo algunos detalles.</p>
+<p><strong>2.1 Procesos del sistema operativo</strong></p>
+<p>Un concepto central en todos los sistemas operativos es el de proceso. Un proceso es básicamente, un programa en ejecución. Consta del programa ejecutable, sus datos y pila, contador y otros registros, además de toda la información necesaria para ejecutar el programa.</p>
+<p>En forma periódica, el sistema operativo decide detener la ejecución de un proceso y comenzar la ejecución de otro; por ejemplo, si el primero de ellos ha utilizado en el  último segundo una porción de tiempo de la CPU mayor de la permitida. Cuando un proceso se detiene en forma temporal, éste debe volverse a inicializar en el mismo estado en que se encontraba al detenerse. Esto quiere decir que toda la información relativa al proceso debe almacenarse en forma explícita en alguna parte durante la suspensión.</p>
+<p>Por ejemplo, si el proceso abrió varios archivos, debe registrarse en algún lugar la posición exacta del proceso en los archivos de modo que una instrucción READ dada después de reiniciado el proceso lea los datos adecuados.</p>
+<p>En muchos sistemas operativos, toda la información relativa a un proceso, distinta del contenido de su propio espacio de dirección, se almacena en una tabla del sistema operativo llamada tabla de procesos, la cual consta de  un  arreglo  (o  lista  ligada)  de  estructuras,  una  por  cada  proceso existente en ese momento. Así, un proceso (suspendido) consta de su espacio de dirección, llamado imagen central (en honor de las memorias de  núcleo  magnético  utilizadas  antaño)  y  los  datos  de  su  tabla  de procesos, que entre otras cosas contiene sus registros. Las llamadas al sistema de control de procesos fundamentales son las que se ocupan de la creación y fin de los procesos. Un proceso llamado intérprete de comando o Shell lee los comandos a partir de una terminal. El usuario acaba de escribir un comando que solicita la compilación de un programa.</p>
+<p>El Shell debe crear entonces un nuevo proceso que ejecutará el compilador. Cuando ese proceso ha concluido la compilación, ejecuta una llamada al sistema para terminarlo. Si un proceso puede crear uno o más procesos (conocidos como procesos hijo) y estos procesos pueden crear a su vez procesos hijo, llegaremos en forma rápida a la estructura de árbol. Se dispone de otros tipos de llamadas a proceso para solicitar más memoria (o liberar la memoria no utilizada), esperar a que un proceso hijo termine o bien encimar su programa con otro distinto.</p>
+<p>En ciertas ocasiones, existe la necesidad de comunicar información a un proceso en ejecución de forma que éste no quede en espera de ella. Por ejemplo, un proceso que se  comunica con otro en una  computadora distinta lo hace mediante el envío de mensajes en una red.</p>
+<p>Para protegerse de la posibilidad de que un mensaje o su réplica se pierdan, el emisor puede solicitar que su propio sistema operativo lo notifique después de un número determinado de segundos, de forma que pueda retransmitir el mensaje si no ha recibido una confirmación todavía. Después de establecer este cronómetro, el programa puede continuar con otra tarea.</p>
+<p>Al transcurrir ese número determinado de segundos, el sistema operativo envía una señal al proceso. La señal hace que el proceso se suspenda en forma temporal sin importar lo que haga, guarda sus registros en la “pila” y comienza a ejecutar un procedimiento especial de control de la señal; por ejemplo, para retransmitir un mensaje que podría estar perdido. Cuando dicho procedimiento termina su labor, el proceso en ejecución continúa a partir del estado en que se encontraba justo antes de la señal.</p>
+<p>Las señales son el análogo en software de las interrupciones de hardware y pueden ser generadas por una variedad de causas, además de la expiración de los cronómetros. Muchas de las trampas detectadas por el hardware, como la ejecución de una instrucción ilegal o uso de una dirección inválida, se convierten también en señales hacia el proceso culpable. Las señales se utilizan también para la comunicación entre procesos, cuando un proceso desea comunicar algo urgente a otro.</p>
+<p> En un sistema de multiprogramación, es importante mantener un registro a qué usuario pertenece cada proceso. En dicho sistema, cada usuario autorizado tiene asignada una uid (identificación del usuario), que, por lo general, es un entero de 16 o 32 bits. Cada proceso tiene asignada la clave de un usuario.</p>
+<p>Cuando el proceso envía una señal a otro, se debe hacer una verificación para ver si el emisor y el receptor tienen la misma identificación del usuario. En forma similar, las personas  se  pueden dividir en grupos  (equipos  de proyecto,  departamentos,   etc.)   cada   uno   de   ellos   con   su   gid (identificación de grupo). Ambas identificaciones juegan un papel en la protección de la información contenida en la computadora (por ejemplo, a veces usted podría examinar los informes de las personas en su grupo, pero no los informes de las gentes ajenas a él).</p></div>
+</div>
+</div>
+</div>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Obra publicada con</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Licencia Creative Commons Reconocimiento Compartir igual 4.0</a></p>
+</div>
+</div>
+</div>
+<div id='bottomPagination'>
+<div class="pagination noprt">
+<a href="qu_es_un_so.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="tipos_de_so.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</div>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_max_js.js"></script></body></html>

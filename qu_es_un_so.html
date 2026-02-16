@@ -1,0 +1,74 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="es" xml:lang="es" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>¿Qué es un SO? </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta http-equiv="content-language" content="es" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+	</head>
+<body class="exe-web-site" id="exe-node-5"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<div id="emptyHeader"></div>
+<div id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">SO</a></li>
+   <li><a href="inicio.html" class="no-ch">Inicio</a></li>
+   <li class="current-page-parent"><a href="desarrollo.html" class="current-page-parent daddy">Desarrollo</a>
+   <ul>
+      <li id="active"><a href="qu_es_un_so.html" class="active no-ch">¿Qué es un SO?</a></li>
+      <li><a href="conceptos_de_los_so.html" class="no-ch">Conceptos de los SO</a></li>
+      <li><a href="tipos_de_so.html" class="no-ch">Tipos de SO</a></li>
+   </ul>
+   </li>
+   <li><a href="cierre.html" class="no-ch">Cierre</a></li>
+</ul>
+</div>
+<div id='topPagination'>
+<div class="pagination noprt">
+<a href="desarrollo.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="conceptos_de_los_so.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</div>
+</div>
+<div id="main-wrapper">
+<div id="main"><a name="main"></a>
+<div id="nodeDecoration"><h1 id="nodeTitle">¿Qué es un SO?</h1></div>
+<div class="iDevice_wrapper textIdevice" id="id8">
+<div class="iDevice emphasis0" >
+<div id="ta8_120_2" class="block iDevice_content">
+<div class="exe-text"><p><strong>1.1 ¿QUE ES UN SISTEMA OPERATIVO?</strong></p>
+<p>La mayoría de los usuarios de computadora tienen cierta experiencia con un sistema operativo, pero es difícil poder precisar la definición de éste. Parte del problema es que los sistemas operativos llevan a cabo dos funciones que, en esencia, no tienen relación entre sí, por lo que, según la persona que hable, usted podría oír más información acerca de una función u otra. Analicemos ambas funciones.</p>
+<p><strong>1.1.2 El sistema operativo como una máquina extendida</strong></p>
+<p>La   arquitectura   a   nivel   del   lenguaje   de   máquina   (conjunto   de instrucciones, organización de la memoria, E/S y estructura del bus) de la mayoría de las computadoras es primitivo y difícil de programar, particularmente en la entrada/salida. Para que este punto sea más concreto, analicemos en forma breve la forma en que la E/S se lleva a cabo con el chip controlador NEC PD765, el cual se utiliza en la IBM PC y otras muchas computadoras personales. El chip PD765 tiene 16 comandos, cada uno de los cuales queda determinado mediante la acción de cargar entre 1 y 9 bytes en un registro de dispositivo. Estos comandos se utilizan para leer y escribir datos, mover el brazo del disco, dar formato a las pistas, así  como inicializar,  sensibilizar,  volver  a  inicializar  y  volver a  calibrar  el controlador y las unidades.</p>
+<p>Sin entrar en los detalles reales, debe quedar claro que el programador común no desea inmiscuirse demasiado en la programación de los discos flexibles.  En  lugar  de  esto,  el  programador  desearía  una  abstracción sencilla y de alto nivel con la cual trabajar.</p>
+<p>En el caso de los discos, una abstracción típica es que el disco contenga una  colección  de archivos,  cada  uno  de  ellos  con  un  nombre.  Cada archivo puede ser abierto para la lectura o escritura, después se lee o se escribe y, por último, se cierra. Los detalles de si el registro debe utilizar la modulación de frecuencia modificada o de cuál es el estado actual del motor no deben aparecer en la abstracción presentada al usuario.</p>
+<p>El programa que oculta la verdad acerca del hardware al programador y presenta una agradable y sencilla visión de los archivos con su nombre, los cuales se puedan leer o escribir en ellos es por supuesto, el sistema operativo. Así como el sistema operativo protege al programador del hardware del disco y presenta una sencilla interfaz orientada a archivos, también oculta varios asuntos poco agradables relacionados con las interrupciones, cronómetros, control de la memoria y otras características de bajo nivel. En cada caso, la abstracción que se presenta al usuario del sistema operativo es mucho más simple y fácil de utilizar que el hardware subyacente.</p>
+<p>En esta perspectiva, la función del sistema operativo es presentar al usuario el equivalente de una máquina extendida o máquina virtual que sea más fácil de programar que el hardware subyacente.</p>
+<p><strong>1.1.3 El sistema operativo como controlador de recursos</strong></p>
+<p>El concepto del sistema operativo como algo que en primer lugar proporciona a sus usuarios una interfaz conveniente entra en una visión de abajo hacia arriba. Un punto de vista alternativo, de arriba hacia abajo, sostiene que el sistema operativo está ahí para controlar todas las piezas de un complejo sistema. Las computadoras modernas constan de procesadores,  memorias,  cronómetros,  discos,  terminales,  unidades  de cinta magnética, interfaces de red, impresoras láser y una amplia gama de otros dispositivos.</p>
+<p>Desde este punto de vista, la labor del sistema operativo es la de proporcionar una asignación ordenada y controlada de los procesadores, memorias y dispositivos de E/S para los varios programas que compiten por ellos.</p>
+<p>Si una computadora tiene varios usuarios, es todavía más evidente la necesidad del control y protección de la memoria, los dispositivos de E/S y demás recursos. Esta necesidad surge del hecho de que, con frecuencia, los usuarios deben compartir costosos recursos, como las unidades de almacenamiento y periféricos.</p>
+<p>Sin  señalar  el  aspecto  económico,  también  se  requiere  a  menudo compartir la información entre aquellos usuarios que trabajan juntos. En resumen, este punto de vista del sistema operativo sostiene que su principal tarea es la de llevar un registro de la utilización de los recursos, dar paso a las solicitudes de recursos, llevar la cuenta de su uso y mediar entre las solicitudes en conflicto de los distintos programas y usuarios.</p></div>
+</div>
+</div>
+</div>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Obra publicada con</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Licencia Creative Commons Reconocimiento Compartir igual 4.0</a></p>
+</div>
+</div>
+</div>
+<div id='bottomPagination'>
+<div class="pagination noprt">
+<a href="desarrollo.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="conceptos_de_los_so.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</div>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_max_js.js"></script></body></html>
